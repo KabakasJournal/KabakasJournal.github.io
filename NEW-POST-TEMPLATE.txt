@@ -1,0 +1,39 @@
+HOW TO ADD A NEW ARTICLE
+
+1. Put the article photograph in the matching category folder, for example:
+     images/nursing/my-new-post.jpg
+   (Use a real, relevant photograph, about 1600 pixels wide, under 400 KB.)
+
+2. Open js/posts/posts-1.js. Copy this block and paste it right under the line:
+     export const POSTS = [
+   Change every value. The slug must be new and unique (lowercase letters, numbers, dashes).
+
+  {
+    slug: "my-new-post",
+    published: true,
+    image: "images/writing/my-new-post.jpg",
+    title: "My new post title",
+    category: "Writing",          // Education, Lifestyle, Nursing, Research, Technology or Writing
+    tags: ["tag-one", "tag-two"],
+    date: "2026-12-10",
+    readTime: 6,
+    excerpt: "One or two sentences that make people want to read.",
+    content: `
+      <p>Your first paragraph.</p>
+      <h2>A heading</h2>
+      <p>More text.</p>
+    `
+  },
+
+   Do not forget the comma after the closing brace.
+   When a posts file reaches 50 articles, start using posts-2.js.
+   Set published: false to keep a draft hidden.
+
+3. In the project folder, run:   npm run build
+   This creates the article page, updates the homepage, the All Articles page,
+   the topic pages, the search index and sitemap.xml.
+
+4. Check the new page in your browser, then publish:
+     git add -A
+     git commit -m "Add article: My new post title"
+     git push origin main

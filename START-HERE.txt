@@ -1,0 +1,11 @@
+KABAKA'S JOURNAL - FULL UPDATED WEBSITE
+
+This folder is the complete website. Copy everything inside it into your
+"My Blog" project folder (see the steps Claude gave you in the chat), then:
+
+    git status
+    git add -A
+    git commit -m "Rebuild site with real About, Contact, topic, archive and legal pages"
+    git push origin main
+
+To add articles later, read NEW-POST-TEMPLATE.txt, then run:  npm run build

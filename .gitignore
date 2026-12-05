@@ -1,0 +1,9 @@
+# Backups and temporary files must never be published
+backup-*/
+project-backups/
+*.backup*
+*.bak
+*.ps1
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+  "name": "kabakas-journal-static-pages",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "build:articles": "node scripts/build-site.mjs"
+  }
+}

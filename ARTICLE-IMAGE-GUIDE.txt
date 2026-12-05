@@ -1,0 +1,22 @@
+WEBSITE CATEGORY AND ARTICLE IMAGE GUIDE
+
+The six categories match the folders inside images/:
+Education, Lifestyle, Nursing, Research, Technology and Writing.
+
+Keep the six category photographs directly inside images/ (not in the subfolders):
+images/education.jpg  images/lifestyle.jpg  images/nursing.jpg
+images/research.jpg   images/technology.jpg images/writing.jpg
+images/hero-health.jpg   images/kabaka.jpg (author photo)
+
+Each article has its own photograph inside its category folder, for example:
+images/nursing/patient-communication-health-literacy.jpg
+images/nursing/nursing-council-exam-preparation.jpg
+images/writing/the-ugly-first-draft.jpg
+images/technology/free-ai-tools-for-web-building.jpg
+images/lifestyle/calm-daily-routine-for-creators.jpg
+images/lifestyle/why-i-started-this-blog.jpg
+images/education/mathematics-made-simple-ss3.jpg
+images/research/how-to-conduct-effective-research.jpg
+
+If an article photograph is missing, the site shows the category photograph.
+Filenames and uppercase/lowercase spelling must match exactly for GitHub Pages.
