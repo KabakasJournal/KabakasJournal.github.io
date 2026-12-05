@@ -7,6 +7,35 @@
 */
 export const POSTS = [
   {
+    slug: "medication-safety-in-nursing",
+    published: true,
+    image: "images/nursing/medication-safety-in-nursing.svg",
+    title: "Medication Safety in Nursing: Understanding the Errors That Can Put Patients at Risk",
+    category: "Nursing",
+    tags: ["nursing","medication-safety","patient-safety","medication-errors","clinical-practice"],
+    date: "2026-12-05",
+    readTime: 9,
+    cover: { a: "#0B3B5C", b: "#2B8FCB", symbol: "✚" },
+    excerpt: "Medication safety is more than checking a drug label. Explore common medication errors, the importance of verification and documentation, and practical ways nurses can protect patients.",
+    content: `
+      <p>Medication administration is one of the most familiar responsibilities in nursing. It is also one of the areas where familiarity can become a risk. A prescription can change, a patient's condition can deteriorate, or a medicine can be withheld for a clinical reason.</p>
+      <p>Medication safety depends on checking the current order, assessing the patient, communicating clearly and documenting accurately. Confidence must never replace verification.</p>
+      <h2>When routine becomes overconfidence</h2>
+      <p>A nurse may have administered the same medicine for several days and begin to rely on memory. If the prescription changes and the current medication record is not checked, an outdated dose may be given. Familiarity does not guarantee that an instruction is still correct.</p>
+      <h2>The medication rights</h2>
+      <p>Use the medication rights as reminders: right patient, medicine, dose, route, time, documentation, reason and response. Lists vary, and they do not replace clinical judgement or clarification of an unclear order.</p>
+      <h2>Assess the patient and verify the prescription</h2>
+      <p>Check relevant allergies, observations, contraindications, the current prescription and any monitoring requirements. Pause and clarify an incomplete, contradictory or clinically questionable instruction before proceeding.</p>
+      <h2>High-alert medicines, interruptions and calculations</h2>
+      <p>High-alert medicines require safeguards defined by local policy. Check units, concentrations and calculations carefully. Reduce avoidable interruptions, prepare for one patient at a time and repeat a check if concentration has been broken.</p>
+      <h2>Documentation and incident reporting</h2>
+      <p>Document administration accurately and promptly. Record omitted, delayed or refused doses with the reason and actions taken. If an error reaches a patient, prioritise assessment and appropriate clinical escalation, then follow the facility's incident-reporting procedure. Report near misses as well.</p>
+      <h2>Build a habit of verification</h2>
+      <p>Safe medication practice depends on reliable individual habits, teamwork and systems that support safe care. A medicine should never be given simply because it is familiar; the current order must be verified and the patient assessed.</p>
+    `,
+  },
+
+  {
     slug: "plain-words-for-patients",
     published: true,
     image: "images/nursing/patient-communication-health-literacy.jpg",
