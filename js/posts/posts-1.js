@@ -1000,7 +1000,7 @@ Your first draft has a different responsibility</h2>
   tags: ["habits", "focus", "productivity", "work-life-balance"],
   date: "2026-10-08",
   updated: "2026-12-06",
-  readTime: 5,
+  readTime: 6,
   cover: { a: "#7A3E00", b: "#E8A33D", symbol: "☀" },
   excerpt: "A productive creative routine does not require filling every hour. Learn how to choose daily priorities, protect focused work, organise smaller tasks and make room for rest without losing momentum.",
   content: `
@@ -1047,7 +1047,16 @@ Your first draft has a different responsibility</h2>
 
       <p>Some days will be less productive than others. On a difficult day, reduce the plan to one useful task. You might write a paragraph, review a lesson, organise a project folder or prepare the next step. Small progress can keep a project moving, but it is also reasonable to stop and rest when you need to.</p>
 
-      <h2>Review the routine instead of blaming yourself</h2>
+      <h2>Adapt the routine when you have other responsibilities</h2>
+<p>Not every creator has an uninterrupted morning or a full day available for creative work. You may have a job, classes, family responsibilities or other commitments. In that situation, the goal is not to imitate a full-time creator's timetable. It is to identify a realistic period you can protect.</p>
+<p>For example, you might use 30 minutes before your day begins to outline an article, then use 45 minutes in the evening to develop one section. On another day, you might use a short session to record a video and reserve a longer block at the weekend for editing. The work can be divided across the week without requiring every task to happen in one sitting.</p>
+<p>When time is limited, decide what the next action is before you stop. Instead of writing "continue article" in your notes, write "add the example under the second heading". A clear next step makes it easier to return to the work when you have another available session.</p>
+
+<h2>Plan the week without filling every hour</h2>
+<p>A weekly plan can help you avoid deciding from scratch every morning. Choose the main outcome you want by the end of the week, then identify the few tasks that will move it forward. You might draft on one day, revise on another, record or design on a third and publish only after checking the work. Keep some space for unexpected responsibilities and recovery.</p>
+<p>Do not turn the plan into a strict test of your worth. If a task takes longer than expected, adjust the sequence. A routine is useful because it gives your work direction, not because every box must be completed exactly as written.</p>
+
+<h2>Review the routine instead of blaming yourself</h2>
 
       <p>At the end of the week, look at what actually happened. Which tasks received your attention? What repeatedly interrupted you? Were your daily priorities realistic? Did you allow enough time for editing, administration and rest?</p>
 
