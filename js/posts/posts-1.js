@@ -526,7 +526,7 @@ export const POSTS = [
 
 <h2>Further reading</h2>
 <ul>
-<li><a href="https://nmcn.gov.ng/" target="_blank" rel="noopener noreferrer">Nursing and Midwifery Council of Nigeria</a> — consult the Council's official channels for current regulatory and examination information.</li>
+<li><a href="https://www.nmcn.gov.ng/" target="_blank" rel="noopener noreferrer">Nursing and Midwifery Council of Nigeria</a> — consult the Council's official channels for current regulatory and examination information.</li>
 <li><a href="https://portal.nmcnigeria.org/" target="_blank" rel="noopener noreferrer">NMCN registration portal</a> — check the current portal instructions applicable to your programme and examination category.</li>
 </ul>`,
 },
