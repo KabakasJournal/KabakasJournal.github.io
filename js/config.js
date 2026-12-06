@@ -9,7 +9,7 @@ window.CONFIG = {
 
   author: "Ezeikpe Akachukwu Kingsley (Kabaka)",
 
-  authorRole: "Registered Nurse (RN), Author, Teacher & Technology Entrepreneur",
+  authorRole: "Nurse, Author, Teacher & Technology Entrepreneur",
 
   authorBio: "I’m Kabaka, a registered nurse, writer, educator and app developer. I write about healthcare, education, research, technology and the experience of learning and creating.",
 
