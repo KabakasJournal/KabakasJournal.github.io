@@ -370,7 +370,7 @@ for (const p of POSTS) {
   const body = `  <article class="article">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../category/${catOf(p.category).slug}/">${esc(p.category)}</a></nav>
     <h1>${esc(title)}</h1>
-    <div class="byline"><span>By ${esc(author)}</span>${isDate(p.date) ? `<time datetime="${p.date}">${fmtDate(p.date)}</time>` : ''}<span>${Math.max(1, Number(p.readTime) || 1)} min read</span></div>
+    <div class="byline"><span>By ${esc(author)}</span>${isDate(p.date) ? `<time datetime="${p.date}">${fmtDate(p.date)}</time>` : ''}${isDate(p.updated) && p.updated !== p.date ? `<span>Updated ${fmtDate(p.updated)}</span>` : ''}<span>${Math.max(1, Number(p.readTime) || 1)} min read</span></div>
     <figure class="article-cover"><img src="../../${esc(img)}" alt="${esc(title)}"></figure>
     <div class="prose">${p.content}</div>
     ${health}
@@ -401,14 +401,14 @@ ${related.map(o => card(o, 2)).join('\n')}
     ogType: 'article', ogImage: `${SITE}${img}`,
     jsonld: [{
       '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title, description: excerpt,
-      datePublished: isDate(p.date) ? p.date : undefined, dateModified: isDate(p.date) ? p.date : undefined,
+      datePublished: isDate(p.date) ? p.date : undefined, dateModified: isDate(p.updated || p.date) ? (p.updated || p.date) : undefined,
       author: sitePerson, publisher: { '@type': 'Person', name: author }, inLanguage: 'en',
       mainEntityOfPage: { '@type': 'WebPage', '@id': canonical }, image: `${SITE}${img}`, articleSection: p.category,
       wordCount: wordCount(p)
     }, crumbsLd([['Home', SITE], [p.category, `${SITE}category/${catOf(p.category).slug}/`], [title, canonical]])],
     body
   }));
-  urls.push({ loc: canonical, lastmod: p.date });
+  urls.push({ loc: canonical, lastmod: p.updated || p.date });
 }
 
 /* ---------- ABOUT ---------- */
@@ -430,12 +430,14 @@ ${related.map(o => card(o, 2)).join('\n')}
         ${topicList}
     </ul>
 
-    <h2>How I write</h2>
+    <h2>Editorial standards</h2>
     <ul class="plain-list">
-      <li><strong>Original work.</strong> Every article is written for this journal from my own knowledge, study and experience.</li>
-      <li><strong>Honest about limits.</strong> I share what I know and say so when I am still learning.</li>
-      <li><strong>Health content is educational.</strong> My nursing articles explain ideas for learning; they are not personal medical advice. See the <a href="disclaimer.html">disclaimer</a>.</li>
-      <li><strong>Corrections are welcome.</strong> If you spot a mistake, <a href="contact.html">please tell me</a> and I will review it.</li>
+      <li><strong>Original purpose.</strong> Articles are prepared specifically for this journal to explain ideas, answer useful questions or share considered reflections. The aim is to add value rather than reproduce material from elsewhere.</li>
+      <li><strong>Research and sources.</strong> Factual claims, especially in healthcare, education, research and technology, should be checked against reliable primary, official or specialist sources. Where a source materially supports an article, it is linked so readers can examine it themselves.</li>
+      <li><strong>Editorial review.</strong> Articles are reviewed for clarity, structure, usefulness and factual accuracy before publication. AI-assisted tools may support brainstorming, drafting or editing, but their output is not treated as evidence and must be checked before it is used. Articles are not described as peer-reviewed unless a genuine peer-review process has taken place.</li>
+      <li><strong>Honest about limits.</strong> I distinguish professional knowledge, research-based explanation, personal reflection and topics I am still learning about. I do not claim expertise or credentials I do not hold.</li>
+      <li><strong>Health content is educational.</strong> Nursing articles support general learning; they are not personal medical advice or a substitute for professional care. See the <a href="disclaimer.html">disclaimer</a>.</li>
+      <li><strong>Corrections and updates.</strong> If you spot an error or an outdated statement, <a href="contact.html">please tell me</a>. I will review the issue and correct or update the article where appropriate.</li>
     </ul>
 
     <h2>Get in touch</h2>
