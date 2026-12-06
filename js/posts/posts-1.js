@@ -14,6 +14,7 @@ export const POSTS = [
     category: "Nursing",
     tags: ["nursing","medication-safety","patient-safety","medication-errors","clinical-practice"],
     date: "2026-12-05",
+  updated: "2026-12-06",
     readTime: 6,
     cover: { a: "#0B3B5C", b: "#2B8FCB", symbol: "✚" },
     excerpt: "Medication safety is not simply about knowing a medicine. It means checking every current instruction, assessing the patient and recognising when something does not look right. Explore how nurses can prevent avoidable medication errors and protect patients.",
@@ -96,6 +97,7 @@ export const POSTS = [
       "clinical-practice",
     ],
     date: "2026-10-30",
+  updated: "2026-12-06",
     readTime: 12,
     cover: { a: "#0B3B5C", b: "#2B8FCB", symbol: "✚" },
     excerpt:
@@ -297,6 +299,7 @@ export const POSTS = [
     "nursing-education",
   ],
   date: "2026-11-01",
+  updated: "2026-12-06",
   readTime: 11,
   cover: { a: "#102C46", b: "#237A9F", symbol: "✚" },
   excerpt:
@@ -965,6 +968,7 @@ export const POSTS = [
   category: "Lifestyle",
   tags: ["habits", "focus", "productivity", "work-life-balance"],
   date: "2026-10-08",
+  updated: "2026-12-06",
   readTime: 5,
   cover: { a: "#7A3E00", b: "#E8A33D", symbol: "☀" },
   excerpt: "A productive creative routine does not require filling every hour. Learn how to choose daily priorities, protect focused work, organise smaller tasks and make room for rest without losing momentum.",
