@@ -96,7 +96,7 @@ export const POSTS = [
       "clinical-practice",
     ],
     date: "2026-10-30",
-    readTime: 9,
+    readTime: 12,
     cover: { a: "#0B3B5C", b: "#2B8FCB", symbol: "✚" },
     excerpt:
       "Effective nursing communication requires more than explaining a diagnosis. Explore health literacy, therapeutic communication, plain-language counselling, teach-back, and evidence-informed strategies for improving patient comprehension, treatment adherence, and safety.",
@@ -274,7 +274,13 @@ export const POSTS = [
     </blockquote>
 
     <p><strong>Key learning point:</strong> Use accurate terminology, explain unfamiliar concepts in plain language, practise therapeutic listening, manage information overload, and verify essential instructions through teach-back. These habits help transform clinical knowledge into safer, more patient-centred care.</p>
-  `,
+  
+
+<h2>Further reading</h2>
+<ul>
+<li><a href="https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html" target="_blank" rel="noopener noreferrer">Agency for Healthcare Research and Quality: Teach-Back</a> — an evidence-based approach for checking whether patients can explain important information in their own words.</li>
+<li><a href="https://www.ahrq.gov/health-literacy/improve/precautions/toolkit.html" target="_blank" rel="noopener noreferrer">AHRQ Health Literacy Universal Precautions Toolkit</a> — practical resources for improving communication and health literacy in care settings.</li>
+</ul>`,
   },
 
 {
@@ -291,7 +297,7 @@ export const POSTS = [
     "nursing-education",
   ],
   date: "2026-11-01",
-  readTime: 10,
+  readTime: 11,
   cover: { a: "#102C46", b: "#237A9F", symbol: "✚" },
   excerpt:
     "Passing a nursing council examination requires more than memorising notes. Develop clinical understanding, strengthen your judgement, master essential nursing concepts and learn to think like a safe, competent nurse.",
@@ -510,7 +516,16 @@ export const POSTS = [
     <p>If you cannot confidently answer these questions, you have not failed. You have identified your next learning targets.</p>
 
     <p>Nursing Council examinations should challenge you to become more knowledgeable, thoughtful and professionally responsible. Prepare with that purpose in mind, and let your learning extend beyond the examination hall.</p>
-  `,
+  
+
+<h2>Check current examination information</h2>
+<p>This article is a study guide, not an examination notice. Candidates should confirm current eligibility requirements, application procedures, examination dates, fees and instructions directly with the Nursing and Midwifery Council of Nigeria and their training institution. Administrative requirements can change, so do not rely on an old screenshot, forwarded message or third-party post when preparing an application.</p>
+
+<h2>Further reading</h2>
+<ul>
+<li><a href="https://nmcn.gov.ng/" target="_blank" rel="noopener noreferrer">Nursing and Midwifery Council of Nigeria</a> — consult the Council's official channels for current regulatory and examination information.</li>
+<li><a href="https://portal.nmcnigeria.org/" target="_blank" rel="noopener noreferrer">NMCN registration portal</a> — check the current portal instructions applicable to your programme and examination category.</li>
+</ul>`,
 },
 
   {
