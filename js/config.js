@@ -16,18 +16,18 @@ window.CONFIG = {
   authorPhoto: "images/kabaka.jpg",
 
   about: [
-    "I'm Ezeikpe Akachukwu Kingsley, though most people know me as Kabaka. I'm a nurse, writer and app builder. Over time, my interests have taken me into healthcare, research, teaching, books, software and a number of other areas. I enjoy learning, asking questions and finding practical ways to put what I learn to use.",
+    "I'm Ezeikpe Akachukwu Kingsley, though many people know me as Kabaka. I am a registered nurse, writer, educator and app builder. My interests and work bring together healthcare, education, research, writing and technology.",
 
-    "I started this journal as a place to share some of those interests. You'll find articles about nursing and healthcare, medical education, research, writing, technology, coding, app development and digital tools. I also write about teaching, personal experiences and ideas that I think are worth discussing.",
+    "I created Kabaka's Journal as an independent publication where I can explain useful ideas, document what I am learning and share considered reflections. The subjects vary, but the purpose is consistent: to make information clearer, encourage critical thinking and give readers something practical or worthwhile to take away.",
 
-    "Some of my writing comes from professional experience. Other pieces come from studying, experimenting, building projects or simply trying to understand something better. I don't expect to have every answer, and I don't want to pretend otherwise. When I learn something worth sharing, I want to be able to explain it clearly and make it useful to someone else.",
+    "My nursing background informs the healthcare and nursing topics I write about. Other articles reflect study, reading, experimentation and the process of building digital projects. I aim to distinguish professional knowledge from personal reflection and from subjects I am still learning about.",
 
-    "I also believe in learning by doing. That means writing, making mistakes, trying again, building things and being willing to start from the beginning when necessary. You'll see some of that process reflected here.",
+    "I value clear explanations, evidence and intellectual honesty. Important factual claims should be checked against reliable sources, and readers should be able to follow references where they are provided. When information changes or an error is identified, the article should be reviewed and corrected where appropriate.",
 
-    "This journal will grow as I do. The subjects may vary, but the intention is straightforward: to share what I know, document what I'm learning and make room for worthwhile conversations.",
+    "Kabaka's Journal is an independent publication, not a healthcare provider, examination authority or academic journal. Its educational articles do not replace professional advice, official instructions or the original sources linked in the text.",
 
-    "Thank you for stopping by. I hope you find something here that is useful, interesting or simply worth your time."
-  ],
+    "Thank you for reading. I welcome thoughtful questions, feedback and corrections through the contact page."
+  ]
 
   email: "ezeikpeakachukwu0@gmail.com",
 
