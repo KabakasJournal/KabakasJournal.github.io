@@ -652,7 +652,7 @@ Your first draft has a different responsibility</h2>
 },
   {
   slug: "understanding-computer-hardware-choose-right-laptop",
-  published: false,
+  published: true,
   image: "images/technology.jpg",
   title: "Understanding Computer Hardware: How to Choose the Right Laptop Without Wasting Your Money",
   category: "Technology",
@@ -663,495 +663,141 @@ Your first draft has a different responsibility</h2>
   cover: { a: "#14213D", b: "#2563A6", symbol: "◆" },
   excerpt: "A practical guide to comparing laptop processors, memory, storage, graphics, battery condition and operating-system support before buying a new or fairly used computer.",
   content: `
-    <p>A computer is more than just another appliance. For someone entering the technology industry, an established professional, a student, a designer or a business owner, the computer they use can influence how effectively they work, how quickly they complete tasks and how smoothly they progress.</p>
 
-    <p>Imagine beginning your journey into software development with a laptop that struggles whenever you open your code editor, browser and other necessary applications. You may have the motivation to learn and the time to practise, but your computer keeps slowing you down. Eventually, what should have been a productive learning experience becomes frustrating.</p>
-
-    <p>This is one reason choosing the right computer matters. Your laptop does not need to be the most expensive machine in the market, but it should be capable of handling the work you intend to do.</p>
-
-    <p>The challenge is that computer shops are filled with different brands, models and specifications. You may hear terms such as Intel Core i5, Ryzen 7, 8GB RAM, 512GB SSD and dedicated graphics, but what do they actually mean? More importantly, which of them should matter to you?</p>
-
-    <p>Before visiting a computer store, you should have a reasonable understanding of what you need. The right choice begins with understanding your work, your budget and the hardware that supports both.</p>
-
-    <h2>1. Why Your Choice of Computer Matters</h2>
-
-    <p>Different people have different computing needs. A student who mainly uses a laptop for assignments, online classes and research may not need the same machine as a software developer working with multiple applications, virtual machines and development tools.</p>
-
-    <p>Likewise, a business owner who primarily uses spreadsheets, email and office applications may have different requirements from a graphic designer working with large images and demanding creative software.</p>
-
-    <p>This means that buying a laptop should not begin with asking, "Which brand is the best?" It should begin with asking, "What do I intend to use this computer for?"</p>
-
-    <p>Your answer helps determine the processor, memory, storage and other features you should look for. It also prevents you from paying for capabilities you may never use or buying a machine that becomes inadequate shortly after purchase.</p>
-
-    <p>For anyone moving into technology, this consideration is particularly important. As you learn, your work may gradually become more demanding. A laptop that handles basic browsing comfortably may struggle when you begin running development environments, databases, design applications or several programs simultaneously.</p>
-
-    <p>A good purchase should therefore meet your present needs while leaving reasonable room for growth.</p>
-
-    <h2>2. Understanding What Makes a Computer Work</h2>
-
-    <p>You do not need to become a computer engineer to understand the major components of a laptop. However, knowing what each component does will make it easier to recognise what you are paying for.</p>
-
-    <h3>The Processor (CPU)</h3>
-
-    <p>The processor, also called the Central Processing Unit (CPU), is often described as the brain of the computer. It carries out instructions, performs calculations and helps applications complete their tasks.</p>
-
-    <p>Think about preparing a meal. The processor is like the person coordinating and carrying out the work. A more capable processor can handle demanding tasks more effectively, although its performance also depends on its design, power limits, cooling and the software being used.</p>
-
-    <h3>RAM (Random Access Memory)</h3>
-
-    <p>RAM is the computer's temporary working space. It holds the information and applications your computer is actively using so that the processor can access them quickly.</p>
-
-    <p>Imagine working at a desk. If the desk is small, you may struggle when several books, documents and tools need to remain open at the same time. A larger desk gives you more room to work comfortably.</p>
-
-    <p>RAM serves a similar purpose. A laptop with 4GB of RAM has less working space than one with 8GB, while 16GB provides more room for demanding multitasking. However, RAM is not the only factor that determines speed; the processor and storage also matter.</p>
-
-    <p>For someone learning technology, having several browser tabs, a code editor and other applications open at once can make sufficient RAM particularly valuable.</p>
-
-    <h3>Storage</h3>
-
-    <p>Storage is where your computer keeps files, applications, documents, photographs and the operating system, even when the laptop is switched off.</p>
-
-    <p>There are two common storage types you should understand: Hard Disk Drives (HDDs) and Solid-State Drives (SSDs).</p>
-
-    <p>An HDD stores information using moving mechanical parts, while an SSD uses electronic memory without the same moving components. In practical terms, SSDs generally allow laptops to start up faster, open applications more quickly and feel more responsive.</p>
-
-    <p>Do not confuse storage capacity with speed. A 1TB drive has more storage space than a 512GB drive, but capacity alone does not tell you how fast the drive is. For most people buying a laptop today, an SSD is a sensible preference.</p>
-
-    <h3>Graphics (GPU)</h3>
-
-    <p>The Graphics Processing Unit (GPU) handles the work involved in producing images, videos and other visual output.</p>
-
-    <p>Some laptops use integrated graphics, which are built into the processor and share system resources. Others have dedicated graphics hardware with its own graphics memory.</p>
-
-    <p>Integrated graphics are suitable for many everyday activities, including browsing, office work, video playback and some development tasks. Dedicated graphics are more useful for demanding gaming, 3D work and certain creative applications, although the actual performance depends on the specific graphics model.</p>
-
-    <h3>The Motherboard, Battery and Cooling System</h3>
-
-    <p>The motherboard is the main circuit board that connects the computer's components and allows them to communicate.</p>
-
-    <p>The battery supplies power when the laptop is not connected to electricity, while the cooling system helps manage the heat produced during operation. A laptop that overheats regularly may become noisy, uncomfortable to use and less capable of sustaining performance.</p>
-
-    <p>Understanding these components gives you a foundation for evaluating a laptop beyond its appearance or brand name.</p>
-
-    <h2>3. Understanding Laptop Specifications Before You Buy</h2>
-
-    <p>When you visit a computer shop, specifications are often presented as though everyone already understands them. Let's simplify some of the most important ones.</p>
-
-    <h3>Intel versus AMD Processors</h3>
-
-    <p>Intel and AMD are two major processor manufacturers. Both offer processors used in laptops for everyday computing, professional work, gaming and other demanding activities.</p>
-
-    <p>Intel has processor families such as Core i3, Core i5, Core i7 and Core i9, as well as newer Core and Core Ultra naming families. AMD has Ryzen families such as Ryzen 3, Ryzen 5, Ryzen 7 and Ryzen 9.</p>
-
-    <p>It is tempting to assume that one brand is automatically better than the other. That is not a reliable way to choose. A particular Intel processor may outperform one AMD processor, while another AMD model may offer better performance or efficiency than an Intel alternative.</p>
-
-    <p>The important thing is to compare the actual processor models, their generations, performance characteristics and intended use.</p>
-
-    <h3>Understanding Core i3, i5, i7, i9 and Ryzen</h3>
-
-    <p>These names generally indicate different performance tiers within their respective processor families. They help you identify the broad market position of a processor, but they do not tell the whole story.</p>
-
-    <p>For example, an older Core i7 is not automatically better than a newer Core i5. Processor generation, architecture, power requirements and the exact model all influence performance.</p>
-
-    <p>The same caution applies to Ryzen processors. Do not buy a laptop simply because the seller says it has a Ryzen 7. Ask for the full processor model and compare it with other options.</p>
-
-    <h3>Understanding RAM Capacity</h3>
-
-    <p>You will commonly encounter laptops with 4GB, 8GB, 16GB and 32GB of RAM.</p>
-
-    <p>For basic activities, 8GB can provide a reasonable starting point, while 16GB offers more breathing room for multitasking and many technology-learning workloads. More demanding professional tasks may require 32GB or more, depending on the applications involved.</p>
-
-    <p>A 4GB laptop may still handle limited tasks, but it can become restrictive when several modern applications are running. If you are buying a primary laptop for learning software development, consider your future workload rather than focusing only on what you can run today.</p>
-
-    <p>Also ask whether the RAM can be upgraded. Some laptops allow you to add or replace memory, while others have RAM permanently attached to the motherboard. This can affect the laptop's usefulness as your needs grow.</p>
-
-    <h3>SSD versus HDD</h3>
-
-    <p>If you have two laptops with otherwise similar specifications, one using an SSD and the other using an HDD, the SSD-equipped machine will generally feel much more responsive.</p>
-
-    <p>For everyday use, this difference can affect startup time, application loading and file access. Storage capacity still matters, but speed should not be ignored.</p>
-
-    <h3>Integrated versus Dedicated Graphics</h3>
-
-    <p>If your work involves browsing, documents, online learning and general programming, integrated graphics may be sufficient. However, if you intend to work with demanding 3D software, advanced video editing or graphics-intensive applications, a dedicated GPU may be necessary.</p>
-
-    <p>The best approach is to check the requirements of the software you intend to use rather than paying extra for a graphics component you may not need.</p>
-
-    <h2>4. Match the Laptop to the Work You Intend to Do</h2>
-
-    <p>This is where your understanding of hardware becomes useful.</p>
-
-    <p>A student who mainly works with documents, presentations and online research may need a different configuration from a student studying engineering or architecture. A business owner using spreadsheets and email may not require the same graphics capabilities as a designer producing complex visual content.</p>
-
-    <p>For someone entering software development, a laptop with a capable modern processor, preferably 16GB of RAM where the budget allows, and SSD storage provides a more comfortable starting point for learning and working with development tools.</p>
-
-    <p>A designer should pay attention to the processor, RAM, graphics capability and, particularly, display quality. Someone working with video editing or 3D applications should check the specific hardware requirements of the software they intend to use.</p>
-
-    <p>For everyday home users, students and office workers, a balanced machine may be more valuable than an expensive high-performance laptop.</p>
-
-    <p>The important lesson is that there is no single laptop that is perfect for everybody. Your workload should determine your specifications, and your budget should help you decide which capabilities deserve priority.</p>
-
-    <h2>5. Look Beyond the Processor and RAM</h2>
-
-    <p>A laptop may have impressive specifications but still be uncomfortable or unsuitable for everyday work. This is why you should examine other features before making a purchase.</p>
-
-    <p><strong>Screen quality:</strong> Consider screen size, resolution, brightness and viewing comfort. If you spend several hours reading, coding or designing, a poor display can make your work unnecessarily difficult. A Full HD display is a useful target for many buyers, although the right choice depends on the work and budget.</p>
-
-    <p><strong>Battery life:</strong> If you travel frequently or work away from a power source, battery life matters. Remember that advertised battery life may differ from what you experience during actual use.</p>
-
-    <p><strong>Keyboard and touchpad:</strong> You may spend hours typing, so check that the keyboard is comfortable and that every key works properly. The touchpad should also respond accurately.</p>
-
-    <p><strong>Build quality:</strong> Examine the laptop's body, hinges and overall construction. A machine that feels sturdy and is properly maintained is more likely to withstand regular use.</p>
-
-    <p><strong>Ports and connectivity:</strong> Check whether the laptop has the connections you need, such as USB ports, HDMI, USB-C, an audio jack and reliable wireless connectivity. Do not assume every laptop includes every port.</p>
-
-    <h2>6. Should You Buy a New or Fairly Used Laptop?</h2>
-
-    <p>Your budget may determine whether you buy a brand-new laptop or a fairly used one. Neither option is automatically the better choice.</p>
-
-    <p>A new laptop generally offers a fresh battery, less wear and the possibility of a manufacturer's warranty. However, a limited budget may mean that you can only afford a lower specification.</p>
-
-    <p>A fairly used laptop may offer stronger specifications for the same amount of money, but its condition matters enormously. Two laptops with identical specifications can have very different values if one has a healthy battery and the other has a failing battery, damaged screen or faulty keyboard.</p>
-
-    <p>Before buying a used laptop, inspect the screen, keyboard, touchpad, hinges, ports, speakers, camera and charging connection. Check the battery condition and confirm that the actual processor, RAM and storage match what the seller advertised.</p>
-
-    <p>Switch it on and test it before paying. If possible, ask a knowledgeable technician to inspect it, particularly when buying an expensive machine.</p>
-
-    <p>Do not allow an attractive appearance or a low price to make you overlook serious faults.</p>
-
-    <h2>7. Beware of Misleading Specifications</h2>
-
-    <p>One of the easiest ways to waste money is to buy a laptop based on one impressive specification without examining the complete configuration.</p>
-
-    <p>A seller may advertise a Core i7 laptop as though that description alone guarantees excellent performance. However, the processor's exact model and generation matter. An older processor may be less capable than a newer processor in a lower tier.</p>
-
-    <p>Similarly, a laptop with 1TB of storage is not necessarily faster than one with 512GB. The storage type and drive performance matter. A dedicated graphics card is not automatically suitable for every professional graphics workload either; its actual model and memory capacity should be considered.</p>
-
-    <p>Always request the complete specifications. If the seller cannot explain them clearly, ask for the model number so that you can verify the configuration independently.</p>
-
-    <h2>8. A Practical Laptop Buying Checklist</h2>
-
-    <p>Before handing over your money, ask yourself these questions:</p>
-
-    <ul>
-      <li>Have I identified what I will primarily use this laptop for?</li>
-      <li>Is the processor suitable for my intended workload?</li>
-      <li>Is the RAM sufficient, and can it be upgraded if necessary?</li>
-      <li>Does it have SSD storage?</li>
-      <li>Is the graphics capability appropriate for my work?</li>
-      <li>Is the screen comfortable and in good condition?</li>
-      <li>Does the battery meet my expectations?</li>
-      <li>Are the keyboard, touchpad, ports and other components working?</li>
-      <li>If it is fairly used, have I checked its condition properly?</li>
-      <li>Does the price make sense for its specifications and condition?</li>
-    </ul>
-
-    <p>If you cannot answer these questions, take time to investigate before making the purchase.</p>
-
-    <h2>9. Check operating-system support before buying</h2>
-
-    <p>A laptop should not be judged only by whether it switches on or runs the operating system currently installed on it. Check whether the hardware can run a supported operating system and whether the manufacturer still provides drivers for the device. This matters particularly when buying an older or fairly used laptop.</p>
-
-    <p>For buyers considering Windows, Windows 10 support ended on 14 October 2025. Microsoft no longer provides its regular free security updates, feature updates or technical assistance for Windows 10. The computer will still work, but continuing to use an unsupported system without an applicable security-update arrangement increases risk. Before buying an older laptop, check whether its exact hardware meets Windows 11 requirements and whether the upgrade is supported. Do not rely only on a seller's claim that Windows 11 has been installed.</p>
-
-    <p>Microsoft's PC Health Check tool can help assess Windows 11 eligibility. Also check the laptop manufacturer's support page for the exact model, available drivers and firmware updates. A machine that is inexpensive but cannot run a supported operating system may become a poor long-term purchase.</p>
-
-    <h2>10. Verify the exact model, not just the product family</h2>
-
-    <p>Ask the seller for the full laptop model number and exact processor model. Use the processor manufacturer's product information to confirm the specifications rather than relying only on a shop label or handwritten description. Compare the actual configuration with the advertised RAM, storage and graphics. If the laptop is used, inspect it in person and test the components before paying.</p>
-
-    <h2>Final Thoughts</h2>
-
-    <p>Choosing a laptop should never be a decision based entirely on brand popularity, appearance or the highest specification a salesperson can mention. It should be a decision based on understanding.</p>
-
-    <p>For anyone entering technology, your laptop is one of the tools that will support your learning, practice and professional growth. The right machine can make your work more comfortable and help you handle increasingly demanding tasks, while the wrong one can introduce avoidable limitations.</p>
-
-    <p>You do not have to buy the most expensive computer in the store. You need to understand what you are buying, what you expect it to do and whether its capabilities match those expectations.</p>
-
-    <p><strong>Before you spend your money, understand your work, understand the machine and choose accordingly.</strong></p>
-  
-
+<h2>1. Start with what you need the computer to do</h2>
+<p>Before comparing brands or specifications, identify how you intend to use the laptop.</p>
+<p>A student who mainly browses the internet, writes assignments and attends online classes does not need the same hardware as a video editor or software developer.</p>
+<p>Consider these common uses:</p>
+<ul>
+<li><strong>Basic everyday tasks:</strong> Browsing, emails, document editing, video calls and online learning.</li>
+<li><strong>Office and business work:</strong> Spreadsheets, presentations, accounting software and multitasking.</li>
+<li><strong>Programming and development:</strong> Code editors, browsers, databases, development tools and virtual environments.</li>
+<li><strong>Creative work:</strong> Photo editing, graphic design, audio production and video editing.</li>
+<li><strong>Gaming and demanding applications:</strong> Modern games, 3D modelling, simulation and other graphics-intensive workloads.</li>
+</ul>
+<p>Knowing your workload helps you avoid paying for unnecessary specifications or buying a machine that cannot handle your everyday tasks.</p>
+<h2>2. Understand the processor (CPU)</h2>
+<p>The Central Processing Unit, commonly called the CPU or processor, is one of the most important components of a computer. It executes instructions and performs calculations that allow applications and the operating system to function.</p>
+<p>You will often see processor names from Intel and AMD. Examples include Intel Core and Core Ultra processors, and AMD Ryzen processors.</p>
+<p>When comparing processors, consider:</p>
+<ul>
+<li><strong>Generation and model:</strong> Newer processor families often bring improvements, but the model and its performance class matter too.</li>
+<li><strong>Core count:</strong> Cores allow a processor to handle multiple tasks. More cores can help with demanding workloads, although not every application uses them equally.</li>
+<li><strong>Performance class:</strong> A processor designed for entry-level laptops may behave differently from one designed for high-performance machines.</li>
+<li><strong>Power efficiency:</strong> Some processors are designed to balance performance with battery life.</li>
+</ul>
+<p>Do not judge a processor by its brand name alone. An older high-end processor may perform differently from a newer entry-level one. Compare the exact processor model and independent performance reviews before making a decision.</p>
+<h2>3. Pay attention to RAM</h2>
+<p>RAM stands for Random Access Memory. It temporarily stores the data and applications your computer is actively using.</p>
+<p>Think of RAM as the workspace available to your computer. When you open several browser tabs, run a document editor, play a video and use another application, these activities consume memory.</p>
+<p>For a general buying guide:</p>
+<ul>
+<li><strong>4GB RAM:</strong> Very limited for modern everyday multitasking.</li>
+<li><strong>8GB RAM:</strong> A reasonable starting point for basic browsing, documents and light tasks.</li>
+<li><strong>16GB RAM:</strong> A more comfortable choice for multitasking, programming and general professional use.</li>
+<li><strong>32GB RAM or more:</strong> Useful for heavier workloads such as large creative projects, virtual machines and demanding technical applications.</li>
+</ul>
+<p>These are practical guidelines rather than guarantees. Actual requirements depend on the operating system and applications you use.</p>
+<p>Also check whether the RAM is upgradeable. Some laptops have memory permanently soldered to the motherboard, meaning you cannot easily increase it later.</p>
+<h2>4. Choose the right storage</h2>
+<p>Storage is where your files, applications and operating system are kept. This includes documents, photographs, videos, software and downloaded files.</p>
+<p>There are two common storage technologies:</p>
+<p><strong>Hard Disk Drive (HDD):</strong> Traditional mechanical storage. It can offer a large amount of capacity at a lower price, but it is generally slower and more vulnerable to physical shock.</p>
+<p><strong>Solid State Drive (SSD):</strong> Uses flash memory and has no moving mechanical parts. It generally offers much faster startup times, application loading and file access.</p>
+<p>For most people buying a modern laptop, an SSD is the better choice.</p>
+<p>Capacity matters too:</p>
+<ul>
+<li><strong>256GB SSD:</strong> Can work for basic use, but space may become limited.</li>
+<li><strong>512GB SSD:</strong> A practical starting point for many students and professionals.</li>
+<li><strong>1TB SSD:</strong> Better for people who store many files, applications, photographs or videos.</li>
+</ul>
+<p>Remember that the operating system and pre-installed applications use some of the advertised storage. The space available to you will therefore be lower than the headline capacity.</p>
+<h2>5. Do you need a dedicated graphics card?</h2>
+<p>The Graphics Processing Unit (GPU) handles visual processing, including the images and animations displayed on your screen.</p>
+<p>Many laptops use integrated graphics, which are built into or packaged with the processor. These are sufficient for everyday browsing, office work, video playback and many light creative tasks.</p>
+<p>Other laptops include a dedicated graphics card, which has its own graphics-processing resources and usually its own video memory.</p>
+<p>A dedicated GPU can be useful for:</p>
+<ul>
+<li>Advanced video editing</li>
+<li>3D modelling and rendering</li>
+<li>Graphics-intensive games</li>
+<li>Certain engineering and scientific applications</li>
+<li>Workflows that benefit from GPU acceleration</li>
+</ul>
+<p>However, not everyone needs one. A laptop with a dedicated GPU can cost more, consume more power and produce more heat. If your work mainly involves writing, browsing, online learning and ordinary programming, integrated graphics may be sufficient.</p>
+<h2>6. Do not ignore the display</h2>
+<p>The screen is one of the parts of a laptop you interact with most frequently. A poor display can make long working sessions uncomfortable.</p>
+<p>Look at these features:</p>
+<ul>
+<li><strong>Screen size:</strong> Common options include 13-inch, 14-inch, 15.6-inch and 16-inch displays.</li>
+<li><strong>Resolution:</strong> Full HD (1920 × 1080) is a useful baseline for many everyday users.</li>
+<li><strong>Panel quality:</strong> IPS panels generally offer better viewing angles than basic TN panels.</li>
+<li><strong>Brightness:</strong> A brighter screen is easier to use in well-lit environments.</li>
+<li><strong>Colour accuracy:</strong> More important for photographers, designers and video editors than for ordinary office work.</li>
+</ul>
+<p>A large screen may be comfortable for working with several windows, while a smaller laptop may be easier to carry. Choose a balance that suits your daily routine.</p>
+<h2>7. Consider battery life, keyboard and build quality</h2>
+<p>Specifications on paper do not tell the whole story. Two laptops with similar processors and memory can provide very different everyday experiences.</p>
+<p>Before buying, consider:</p>
+<ul>
+<li><strong>Battery life:</strong> Look for independent reviews and real-world battery tests. Manufacturer estimates may not reflect your actual usage.</li>
+<li><strong>Keyboard:</strong> Check the key spacing, typing comfort and layout, especially if you write frequently.</li>
+<li><strong>Touchpad:</strong> Make sure it is responsive and comfortable to use.</li>
+<li><strong>Build quality:</strong> Inspect the hinges, chassis, keyboard deck and screen.</li>
+<li><strong>Ports:</strong> Check whether the laptop has the USB, HDMI, audio and other connections you need.</li>
+<li><strong>Weight:</strong> Consider how often you will carry it.</li>
+<li><strong>Cooling:</strong> A laptop that struggles to manage heat may reduce performance during demanding tasks.</li>
+</ul>
+<p>These features affect your experience every day, so they deserve attention alongside the processor and RAM.</p>
+<h2>8. Buying a new or used laptop</h2>
+<p>A new laptop offers the advantage of a fresh battery, a manufacturer's warranty and less uncertainty about its previous use. However, a well-maintained used laptop may offer better specifications at a lower price.</p>
+<p>If you are considering a used laptop, inspect it carefully.</p>
+<ol>
+<li>Whether the laptop starts properly and operates without unexpected shutdowns.</li>
+<li>The screen for dead pixels, lines, flickering or damage.</li>
+<li>The keyboard, touchpad, speakers, webcam and wireless connectivity.</li>
+<li>The battery condition and whether it charges correctly.</li>
+<li>The storage health and available capacity.</li>
+<li>The hinges, casing, charging port and other physical parts.</li>
+<li>Whether the BIOS or firmware is accessible and the device is not locked to another organisation.</li>
+<li>Whether the exact model supports the operating system you intend to use.</li>
+</ol>
+<p>Ask for the exact model number rather than relying only on a seller's description. If possible, test the laptop in person and obtain a receipt or proof of purchase.</p>
+<h2>9. Be careful with misleading specifications</h2>
+<p>Laptop advertisements can make a machine appear more powerful than it really is.</p>
+<p>For example, an advertisement may say that a laptop has an Intel Core i7 processor. That description alone does not tell you the processor's generation, exact model, power class or performance.</p>
+<p>The same applies to RAM and storage. A laptop with 16GB RAM is not automatically a good purchase if its processor is outdated, its battery is failing or its storage is unreliable.</p>
+<p>Before paying, verify the exact model and specifications. Compare independent reviews, not just the seller's claims.</p>
+<p>Also check operating-system compatibility. Windows 10 reached the end of standard support on October 14, 2025. If you intend to use Windows 11, confirm that the laptop meets Microsoft's hardware requirements rather than assuming that every older laptop can run it officially.</p>
+<h2>10. A practical laptop-buying checklist</h2>
+<p>Use this checklist when comparing laptops:</p>
+<ul>
+<li>The laptop can handle the tasks I intend to perform.</li>
+<li>The processor model and generation are clearly identified.</li>
+<li>It has sufficient RAM for my workload.</li>
+<li>It uses an SSD, with enough storage capacity.</li>
+<li>The graphics hardware matches my requirements.</li>
+<li>The display is comfortable and sufficiently clear.</li>
+<li>The battery condition and expected battery life are acceptable.</li>
+<li>The keyboard, touchpad and ports meet my needs.</li>
+<li>The laptop has good build quality and cooling.</li>
+<li>Its operating system is supported.</li>
+<li>The price is reasonable compared with similar models.</li>
+<li>I have checked the warranty or, for a used laptop, its condition.</li>
+</ul>
+<h2>Final thoughts</h2>
+<p>Buying a laptop should begin with understanding your needs, not chasing the biggest numbers or most expensive brand.</p>
+<p>A good computer is one that helps you complete your work without unnecessary frustration. For some people, that means a reliable machine for writing and online learning. For others, it means a more powerful laptop for programming, design or professional applications.</p>
+<p>Take time to compare the processor, RAM, storage, graphics, display and build quality. Verify the exact model, inspect used machines carefully and consider the cost of future upgrades.</p>
+<p>The goal is not simply to buy a laptop. It is to make a sensible investment in a tool that will serve you well.</p>
 <h2>Further reading</h2>
 <ul>
-<li><a href="https://support.microsoft.com/en-us/windows/experience/compatibility/windows-11-system-requirements" target="_blank" rel="noopener noreferrer">Microsoft: Windows 11 System Requirements</a> — check the minimum hardware requirements.</li>
-<li><a href="https://support.microsoft.com/en-us/windows/experience/compatibility/how-to-use-the-pc-health-check-app" target="_blank" rel="noopener noreferrer">Microsoft: PC Health Check</a> — assess whether a Windows PC is eligible for Windows 11.</li>
-<li><a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025" target="_blank" rel="noopener noreferrer">Microsoft: Windows 10 End of Support</a> — understand the security implications of buying a laptop that still runs Windows 10.</li>
-<li><a href="https://www.intel.com/content/www/us/en/products/details/processors.html" target="_blank" rel="noopener noreferrer">Intel Processor Product Information</a> — verify exact Intel processor specifications.</li>
-<li><a href="https://www.amd.com/en/products/processors/laptop.html" target="_blank" rel="noopener noreferrer">AMD Laptop Processors</a> — compare AMD laptop processor families and specifications.</li>
-</ul>`,
-},
-  {
-  slug: "free-ai-tools-for-web-building",
-  published: true,
-  image: "images/technology/free-ai-tools-for-web-building.jpg",
-  title: "Building Websites with Free AI Tools: A Beginner's Guide",
-  category: "Technology",
-  tags: ["ai", "vscode", "ollama", "web-development", "beginner-programming"],
-  date: "2026-10-15",
-  readTime: 7,
-  cover: { a: "#3A1F5C", b: "#7C3AED", symbol: "✦" },
-  excerpt: "Explore how free and local AI tools can support beginner web development, how to work safely with generated code, and where to find reliable documentation for learning.",
-  content: `
-    <p>Learning to build websites can feel overwhelming at first. You encounter HTML, CSS, JavaScript, code editors, terminal commands and unfamiliar errors. Sometimes, you understand what you want to create but struggle to translate the idea into working code.</p>
-
-    <p>This is one reason AI coding assistants have become useful learning tools. They can explain code, suggest solutions, help organise a project and guide you through problems. The encouraging part is that you do not always need a paid subscription to begin experimenting with AI-assisted development.</p>
-
-    <h2>What does an AI coding assistant do?</h2>
-
-    <p>An AI coding assistant is a tool that helps you work with programming code. You can describe what you want to build, ask questions about unfamiliar code, request explanations or use it to investigate errors.</p>
-
-    <p>For example, you might ask it to create a simple navigation bar, explain why a button is not working or show you how HTML connects to CSS and JavaScript.</p>
-
-    <p>Instead of struggling alone, you have a tool that can help you understand the next step. However, the quality of its answer depends on the tool, the task and the instructions you provide.</p>
-
-    <h2>Start with the tools you already have</h2>
-
-    <p><strong>Visual Studio Code (VS Code)</strong> is a code editor that allows you to create, organise and edit your project files. You can use it to work with HTML, CSS, JavaScript and many other programming languages.</p>
-
-    <p>For a basic website, you might have three files:</p>
-
-    <ul>
-      <li><code>index.html</code> contains the structure and content of the page.</li>
-      <li><code>style.css</code> controls the appearance, including colours, spacing, fonts and layout.</li>
-      <li><code>script.js</code> adds behaviour, such as responding to button clicks or changing content.</li>
-    </ul>
-
-    <p>AI can help you create these files, but it is important to understand how they work together. If the page looks unstyled, for example, you might need to check whether the HTML correctly links to the CSS file.</p>
-
-    <h2>What about free local AI tools such as Ollama?</h2>
-
-    <p><strong>Ollama</strong> allows you to run supported AI models locally on your computer. Rather than sending every prompt to a paid online AI service, you can download a model and interact with it on your own machine.</p>
-
-    <p>This can be useful if you want to experiment without paying for each message. Once the model is downloaded, using it locally does not normally involve a per-message AI service charge. You still need to consider electricity, storage space, computer performance and the time required to download the model.</p>
-
-    <p>Local AI also has limitations. Smaller models may struggle with complex programming tasks, produce code that needs correction or lose track of important details in a large project. A model that runs comfortably on one computer may run slowly on another.</p>
-
-    <p>For this reason, choose a model that your computer can handle and begin with small tasks. Ask it to explain a function or help build one component before asking it to design an entire application.</p>
-
-    <h2>How to get better results from AI</h2>
-
-    <p>The way you describe a task can make a significant difference. A request such as "build me a website" leaves many important details unclear. The AI has to guess the layout, colours, features and file structure.</p>
-
-    <p>A more useful instruction explains what you want, which files are involved and what should remain unchanged.</p>
-
-    <p>For example, instead of writing:</p>
-
-    <blockquote>Make my website better.</blockquote>
-
-    <p>You could write:</p>
-
-    <blockquote>Improve the spacing and mobile layout of my existing website. Keep the current colours, navigation links and article content. Inspect the existing CSS first, explain the proposed changes, and provide a complete replacement CSS file without changing the HTML or JavaScript.</blockquote>
-
-    <p>The second instruction gives the assistant a clearer goal and reduces the chance of unnecessary changes.</p>
-
-    <h2>Five habits that will help you</h2>
-
-    <ol>
-      <li><strong>Give specific instructions.</strong> Explain the feature you want, the problem you are experiencing and the result you expect.</li>
-      <li><strong>Work on one problem at a time.</strong> Fixing one issue before introducing another makes it easier to identify what worked.</li>
-      <li><strong>Ask for explanations.</strong> Do not just accept code. Ask what each important section does and why it is necessary.</li>
-      <li><strong>Test the result.</strong> Run the website, click the buttons, resize the browser and check for errors. Code that looks correct in a response is not necessarily working code.</li>
-      <li><strong>Keep backups or use Git.</strong> Before changing working files, make it possible to return to an earlier version if something goes wrong.</li>
-    </ol>
-
-    <h2>Do not let AI replace your learning</h2>
-
-    <p>One of the easiest mistakes for a beginner is to copy code without understanding it. The application may work temporarily, but when an error appears or you need to add a feature, you may not know where to begin.</p>
-
-    <p>Whenever AI gives you code, take time to read it. Ask questions about unfamiliar terms. Change a small part and observe what happens. Try to explain the result in your own words.</p>
-
-    <p>You do not have to memorise every line. What matters is gradually learning how the pieces fit together and developing the confidence to investigate problems.</p>
-
-    <h2>A simple way to begin today</h2>
-
-    <p>Choose a small project, such as a personal profile page. Use HTML to add your name, introduction and links. Use CSS to make the page attractive. Add a simple JavaScript interaction, such as a button that changes a message.</p>
-
-    <p>If you get stuck, ask an AI assistant to explain the problem or guide you through the next step. Test each change before moving on.</p>
-
-    <p>Once the page works, improve it gradually. Add a navigation menu, make it responsive on mobile screens or organise the code into clearer sections. Each improvement becomes an opportunity to practise.</p>
-
-    <h2>Final thoughts</h2>
-
-    <p>Free AI tools can make learning web development more accessible. Tools such as VS Code give you a place to write and manage code, while local AI models can offer assistance without a recurring per-message AI service charge.</p>
-
-    <p>But no tool automatically makes you a good developer. Your progress still depends on practice, curiosity, testing and your willingness to understand the code you use.</p>
-
-    <p>Start with what you have. Build something small, ask better questions, learn from your mistakes and improve one step at a time.</p>
-
-    <p><strong>The goal is not simply to use AI to build a website. The goal is to become someone who understands how to build, improve and maintain one.</strong></p>
-  
-
-<h2>Use official documentation alongside AI</h2>
-<p>AI-generated explanations can be useful, but they should not be your only learning resource. When you are learning web development, compare important explanations with maintained documentation. The MDN learning pathway introduces the structure of websites, HTML, CSS, JavaScript and publishing. For Ollama, consult its official documentation for installation, supported models, hardware requirements and current features. Tool interfaces, model libraries, pricing and system requirements can change, so check the current documentation before following an old tutorial.</p>
-
-<h2>Further learning</h2>
-<ul>
-<li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website" target="_blank" rel="noopener noreferrer">MDN: Your First Website</a> — a beginner-friendly path through planning, HTML, CSS, JavaScript and publishing.</li>
-<li><a href="https://docs.ollama.com/" target="_blank" rel="noopener noreferrer">Ollama Documentation</a> — current installation, model and usage guidance.</li>
-<li><a href="https://code.visualstudio.com/docs" target="_blank" rel="noopener noreferrer">Visual Studio Code Documentation</a> — editor features, project workflows and extensions.</li>
-</ul>`,
-},
- {
-  slug: "a-calm-daily-routine-for-creators",
-  published: true,
-  image: "images/lifestyle/calm-daily-routine-for-creators.jpg",
-  title: "A Calm Daily Routine for Creators: Work with Focus, Not Pressure",
-  category: "Lifestyle",
-  tags: ["habits", "focus", "productivity", "work-life-balance"],
-  date: "2026-10-08",
-  updated: "2026-12-06",
-  readTime: 6,
-  cover: { a: "#7A3E00", b: "#E8A33D", symbol: "☀" },
-  excerpt: "A productive creative routine does not require filling every hour. Learn how to choose daily priorities, protect focused work, organise smaller tasks and make room for rest without losing momentum.",
-  content: `
-      <p>I used to believe that being productive meant staying busy throughout the day. I could move between projects, answer messages, learn something new and make plans, yet reach the evening unsure what I had actually completed. The problem was not always a lack of effort. My attention was divided between too many things.</p>
-
-      <p>A calmer routine begins with a different question: what deserves my best attention today? Creators have many responsibilities—writing, recording, editing, learning, replying to people and managing the practical side of their work. Trying to give every task equal attention can make the day feel full without making meaningful progress.</p>
-
-      <h2>Choose a small number of priorities</h2>
-
-      <p>Before starting work, identify one important task and no more than two supporting tasks. Your main task might be drafting an article, recording a video, completing a design or making progress on a project. Supporting tasks could include responding to messages, preparing materials or reviewing yesterday's work.</p>
-
-      <p>Write the priorities down. Be specific. "Work on my blog" is difficult to measure, while "draft the introduction and three sections of the article" gives you a clear starting point. If the main task is too large, define the next action you can realistically complete.</p>
-
-      <h2>Protect two focused work sessions</h2>
-
-      <p>You do not need to work intensely every minute. Start with two focused sessions that fit your circumstances. Use the first for the task that requires the most concentration. Use the second for another important activity, such as editing, studying, planning or completing a project task.</p>
-
-      <p>A session might last 45 minutes, an hour or 90 minutes. Choose a duration you can maintain rather than copying someone else's timetable. Before you begin, decide what you intend to finish. Silence notifications where possible, close unrelated tabs and keep a note nearby for ideas that can wait.</p>
-
-      <p>If you are interrupted by family responsibilities, work or an unexpected event, do not treat the entire day as a failure. Resume when you can. A useful routine must be flexible enough to survive ordinary life.</p>
-
-      <h2>Give smaller tasks their own place</h2>
-
-      <p>Messages, comments, emails and administrative work can easily take over the day because they arrive continuously. Instead of checking them whenever a notification appears, group them into one or two periods where practical. This gives you time to respond without allowing every new message to interrupt your main task.</p>
-
-      <p>Creators should also separate making something from preparing to publish it. Writing a script, recording a video and editing it are different kinds of work. You may find it easier to complete them in separate sessions instead of switching between all three repeatedly.</p>
-
-      <h2>A flexible example of a creator's day</h2>
-
-      <p>The following is an example, not a timetable everyone must follow. Change the times to suit your work, energy, family responsibilities and other commitments.</p>
-
-      <ul>
-        <li><strong>Start of the day:</strong> Review your priorities and prepare the materials you need.</li>
-        <li><strong>First focus session:</strong> Work on the most important creative task without unnecessary interruptions.</li>
-        <li><strong>Break:</strong> Step away from the screen, eat, move around or attend to personal responsibilities.</li>
-        <li><strong>Second focus session:</strong> Continue the project or complete another important task, such as editing or studying.</li>
-        <li><strong>Administrative period:</strong> Reply to messages, organise files, schedule work and handle routine tasks.</li>
-        <li><strong>End of the day:</strong> Record what you completed and write down the next action for tomorrow.</li>
-      </ul>
-
-      <h2>Make room for rest and ordinary life</h2>
-
-      <p>A routine that leaves no room for rest is difficult to maintain. Sleep, meals, movement, relationships and time away from work are part of a balanced life, not distractions that must be justified. You do not have to turn every free moment into another opportunity to produce something.</p>
-
-      <p>Some days will be less productive than others. On a difficult day, reduce the plan to one useful task. You might write a paragraph, review a lesson, organise a project folder or prepare the next step. Small progress can keep a project moving, but it is also reasonable to stop and rest when you need to.</p>
-
-      <h2>Adapt the routine when you have other responsibilities</h2>
-<p>Not every creator has an uninterrupted morning or a full day available for creative work. You may have a job, classes, family responsibilities or other commitments. In that situation, the goal is not to imitate a full-time creator's timetable. It is to identify a realistic period you can protect.</p>
-<p>For example, you might use 30 minutes before your day begins to outline an article, then use 45 minutes in the evening to develop one section. On another day, you might use a short session to record a video and reserve a longer block at the weekend for editing. The work can be divided across the week without requiring every task to happen in one sitting.</p>
-<p>When time is limited, decide what the next action is before you stop. Instead of writing "continue article" in your notes, write "add the example under the second heading". A clear next step makes it easier to return to the work when you have another available session.</p>
-
-<h2>Plan the week without filling every hour</h2>
-<p>A weekly plan can help you avoid deciding from scratch every morning. Choose the main outcome you want by the end of the week, then identify the few tasks that will move it forward. You might draft on one day, revise on another, record or design on a third and publish only after checking the work. Keep some space for unexpected responsibilities and recovery.</p>
-<p>Do not turn the plan into a strict test of your worth. If a task takes longer than expected, adjust the sequence. A routine is useful because it gives your work direction, not because every box must be completed exactly as written.</p>
-
-<h2>Review the routine instead of blaming yourself</h2>
-
-      <p>At the end of the week, look at what actually happened. Which tasks received your attention? What repeatedly interrupted you? Were your daily priorities realistic? Did you allow enough time for editing, administration and rest?</p>
-
-      <p>Use the answers to adjust the following week. If a task consistently takes longer than expected, give it more time or break it into smaller steps. If messages interrupt your work, set a more deliberate time to check them. A routine should support your responsibilities, not become another standard you use to criticise yourself.</p>
-
-      <h2>Build a routine you can return to</h2>
-
-      <p>You do not need a perfect schedule or a long list of productivity techniques. Begin with one clear priority, protect a period for focused work, give smaller tasks a place and decide when to stop. Adjust the routine as your circumstances change.</p>
-
-      <p>A calmer working day is not necessarily a day in which you accomplish less. It is a day in which you give meaningful work your attention without allowing every demand to control your time. The aim is not to stay busy from morning until night. It is to make steady progress and still have a life beyond the work.</p>
-    `,
-},
-
- 
-
-{
-  slug: "why-i-started-this-blog",
-  published: true,
-  image: "images/lifestyle/why-i-started-this-blog.jpg",
-  title: "Why I Started This Blog: A Small Beginning with a Greater Purpose",
-  category: "Lifestyle",
-  tags: [
-    "personal-reflection",
-    "purpose",
-    "knowledge-sharing",
-    "impact",
-    "personal-growth"
-  ],
-  date: "2026-09-01",
-  readTime: 4,
-  cover: {
-    a: "#1B1B3A",
-    b: "#6D5BD0",
-    symbol: "✦"
-  },
-  excerpt: "I did not start this blog because I had everything figured out. I started because I believe knowledge should be shared, ideas should be nurtured, and the things we create should leave something meaningful behind.",
-  content: `
-    <p>Every meaningful journey begins somewhere. Sometimes, it begins with a carefully developed plan; at other times, it starts with a simple thought that refuses to fade. For me, the idea behind this blog grew from a question I kept returning to: <strong>What can I create that will be useful to someone beyond myself?</strong></p>
-
-    <p>I have always believed that knowledge should not end with the person who acquires it. The things we learn, the experiences we gather, the mistakes we make and the lessons we discover can become valuable to others. Yet, so much knowledge remains scattered. Some of it is buried in notebooks, some disappears in conversations, and some is eventually forgotten because it was never given the opportunity to reach anyone else.</p>
-
-    <p>I wanted to create a place where those things could live. A place where I could document what I learn, share what I discover and make useful information accessible to people who might need it. That desire became one of the foundations of Kabaka’s Journal.</p>
-
-    <h2>More Than a Place to Publish Articles</h2>
-
-    <p>To some people, a blog is simply a platform for publishing articles. There is nothing wrong with that definition, but I see something more in it. I see an opportunity to teach, to encourage curiosity, to share experiences and to make difficult ideas easier to understand.</p>
-
-    <p>Think about planting a seed. When you put it into the soil, you do not immediately see the tree it could become. You prepare the ground, water it, nurture it and give it time. Eventually, that small seed may grow into a tree that provides shade, shelter or fruit to people who may never know who planted it.</p>
-
-    <p>I find that idea deeply meaningful. It reminds me that the value of what we create is not always limited to what we personally receive from it. Sometimes, the greatest reward is knowing that something we started has become useful to another person.</p>
-
-    <h2>Why I Chose to Share What I Learn</h2>
-
-    <p>I am not creating this platform from a position of having mastered everything. I am still learning, asking questions, making mistakes and discovering new possibilities. I am a nurse, a writer, a learner and someone with a growing interest in technology and innovation. Each of these experiences has taught me something, and each has given me another perspective on the world.</p>
-
-    <p>I also believe that learning becomes more meaningful when we share it. Explaining an idea to another person challenges us to understand it more deeply. Sharing our experiences allows others to learn from our progress and, sometimes, avoid the mistakes we have already made. It also creates room for conversations, corrections and perspectives we might never have considered on our own.</p>
-
-    <p>That is the kind of environment I hope to build here.</p>
-
-    <p>On Kabaka’s Journal, you will find articles about nursing and healthcare, coding and technology, writing and publishing, education, research, useful tools and reflections on everyday life. These subjects may seem different, but they are connected by one central idea: helping people understand more, think critically, develop useful skills and discover new possibilities.</p>
-
-    <h2>The Kind of Impact I Hope to Make</h2>
-
-    <p>I do not measure the value of this project by numbers alone. Growth is important because reaching more people creates more opportunities for knowledge to travel. However, popularity and visibility are not the only measures of meaningful work.</p>
-
-    <p>What matters to me is the possibility that something published here could make a genuine difference in someone's life.</p>
-
-    <p>If a nursing student finds an explanation that makes a difficult concept easier to understand, that matters. If someone takes their first step into programming because an article makes technology feel less intimidating, that matters. If a student approaches an examination with greater confidence, a writer finds the courage to complete a story, or someone discovers a useful idea that changes how they approach a problem, that matters too.</p>
-
-    <p>These may appear to be small achievements, but meaningful change does not always begin with something extraordinary. It can begin with one person learning something new, another person sharing what they know, and someone else using that knowledge to make a better decision.</p>
-
-    <p>Society needs people who are willing to contribute, not only through grand declarations, but also through consistent efforts that educate, encourage and create opportunities for others. I want this platform to be one of my contributions.</p>
-
-    <h2>A Journey of Learning, Creating and Growing</h2>
-
-    <p>I know this blog will evolve. My interests will continue to develop, my knowledge will expand, and the platform itself will grow. There will be new subjects to explore, new ideas to share and lessons that will come from both successes and failures.</p>
-
-    <p>I hope that, years from now, I can look back at these pages and see more than a collection of published articles. I hope to see a record of growth, curiosity, persistence and meaningful contributions. I hope readers will find something useful here, return when they need guidance, and perhaps share what they have learned with someone else.</p>
-
-    <p>Most importantly, I want this to be a place where people do not simply read and move on. I want the ideas shared here to encourage people to question, explore, practise, create and apply what they learn. Knowledge becomes more powerful when it moves beyond the page and begins to influence the way we live, work and relate to one another.</p>
-
-    <h2>Why I Began</h2>
-
-    <p>I may not know exactly how far this journey will go, how many people it will reach or what opportunities it will create. But I know the intention behind it. I started because I believe that what we know, what we learn and what we create should have the potential to serve a purpose beyond ourselves.</p>
-
-    <p>I do not expect every article to change a life, and I do not pretend that one platform can solve every problem. But if something written here helps someone understand a subject, develop a skill, make a better decision or see a possibility they had not considered before, then the effort has meaning.</p>
-
-    <blockquote>
-      <p><strong>I want to create more than a collection of articles. I want to build a space where ideas take root, knowledge grows and the things we share make a meaningful difference in the lives of others.</strong></p>
-    </blockquote>
-
-    <p>This is Kabaka’s Journal. It is a small beginning, built on a simple belief: what we create should leave something good behind.</p>
-
-    <p>Welcome. I am glad you are here.</p>
-  `,
+<li><a href="https://www.intel.com/content/www/us/en/products/details/processors.html" target="_blank" rel="noopener noreferrer">Intel processors</a></li>
+<li><a href="https://www.amd.com/en/products/processors.html" target="_blank" rel="noopener noreferrer">AMD processors</a></li>
+<li><a href="https://support.microsoft.com/en-us/windows/windows-11-system-requirements-86c11283-ea52-4782-9efd-7674389a7ba3" target="_blank" rel="noopener noreferrer">Windows 11 system requirements</a></li>
+<li><a href="https://www.microsoft.com/en-us/windows/end-of-support" target="_blank" rel="noopener noreferrer">Windows end-of-support information</a></li>
+</ul>
+  `
 },
 
 ];
