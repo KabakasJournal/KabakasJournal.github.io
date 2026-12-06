@@ -799,8 +799,6 @@ Your first draft has a different responsibility</h2>
 </ul>
   `
 },
-
-,
   {
     "slug": "free-ai-tools-for-web-building",
     "published": true,
