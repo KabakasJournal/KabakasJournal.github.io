@@ -76,7 +76,7 @@ export const POSTS = [
       <ul>
         <li><a href="https://www.who.int/initiatives/medication-without-harm" target="_blank" rel="noopener noreferrer">World Health Organization: Medication Without Harm</a> — an overview of medication-related harm and safer medication practices.</li>
         <li><a href="https://www.who.int/publications/i/item/medication-safety-in-high-risk-situations" target="_blank" rel="noopener noreferrer">World Health Organization: Medication Safety in High-Risk Situations</a> — guidance on medication, patient and workplace factors that contribute to risk.</li>
-        <li><a href="https://www.ismp.org/recommendations/high-alert-medications-acute-list" target="_blank" rel="noopener noreferrer">Institute for Safe Medication Practices: High-Alert Medications</a> — information on medicines that require additional safeguards.</li>
+        <li><a href="https://home.ecri.org/blogs/guidance-insights-tools/high-alert-medications-in-acute-care-settings" target="_blank" rel="noopener noreferrer">Institute for Safe Medication Practices: High-Alert Medications</a> — information on medicines that require additional safeguards.</li>
       </ul>
     `,
   },
