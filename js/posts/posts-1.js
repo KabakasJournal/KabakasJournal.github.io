@@ -542,8 +542,7 @@ export const POSTS = [
   readTime: 6,
   featured: true,
   cover: { a: "#0E2A2B", b: "#1F6F6B", symbol: "✎" },
-  excerpt:
-    "Perfectionism has stopped more stories from being written than a lack of ideas ever will. Learn why your first draft does not need to be beautiful, how to overcome the urge to keep editing, and how to turn unfinished ideas into completed work.",
+  excerpt: "Learn why drafting and editing work best as separate stages, how to keep moving when a sentence feels unfinished, and how to revise a rough first draft into clearer writing.",
   content: `<p>Many writers know the feeling: a document is open, the first sentence is written, and almost immediately the urge to correct it appears. A word is replaced, a paragraph is rearranged and the opening is rewritten. The writer may spend a long time polishing a small section while the rest of the article, story or chapter remains untouched.</p>
 
 <p>Wanting good writing is not the problem. The difficulty begins when every sentence is expected to sound finished before the writer has discovered what the whole piece needs to say. A first draft and a final draft have different jobs, and confusing those jobs can make finishing unnecessarily difficult.</p>
@@ -870,8 +869,7 @@ Your first draft has a different responsibility</h2>
   date: "2026-10-15",
   readTime: 7,
   cover: { a: "#3A1F5C", b: "#7C3AED", symbol: "✦" },
-  excerpt:
-    "You can start building websites with free AI tools without paying for an expensive subscription. Learn how coding assistants help, what local AI models can do, and how to use them while developing your own skills.",
+  excerpt: "Explore how free and local AI tools can support beginner web development, how to work safely with generated code, and where to find reliable documentation for learning.",
   content: `
     <p>Learning to build websites can feel overwhelming at first. You encounter HTML, CSS, JavaScript, code editors, terminal commands and unfamiliar errors. Sometimes, you understand what you want to create but struggle to translate the idea into working code.</p>
 
