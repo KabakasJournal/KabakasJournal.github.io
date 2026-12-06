@@ -658,10 +658,10 @@ Your first draft has a different responsibility</h2>
   category: "Technology",
   tags: ["computer-hardware", "laptops", "technology", "computer-buying-guide", "beginners"],
   date: "2026-11-14",
-  readTime: 9,
+  updated: "2026-12-06",
+  readTime: 10,
   cover: { a: "#14213D", b: "#2563A6", symbol: "◆" },
-  excerpt:
-    "Choosing the right laptop can influence your productivity, learning and professional growth. Understand computer hardware, compare specifications and learn how to choose a laptop that matches your needs without wasting money.",
+  excerpt: "A practical guide to comparing laptop processors, memory, storage, graphics, battery condition and operating-system support before buying a new or fairly used computer.",
   content: `
     <p>A computer is more than just another appliance. For someone entering the technology industry, an established professional, a student, a designer or a business owner, the computer they use can influence how effectively they work, how quickly they complete tasks and how smoothly they progress.</p>
 
@@ -857,7 +857,16 @@ Your first draft has a different responsibility</h2>
     <p>You do not have to buy the most expensive computer in the store. You need to understand what you are buying, what you expect it to do and whether its capabilities match those expectations.</p>
 
     <p><strong>Before you spend your money, understand your work, understand the machine and choose accordingly.</strong></p>
-  `,
+  
+
+<h2>Further reading</h2>
+<ul>
+<li><a href="https://support.microsoft.com/en-us/windows/experience/compatibility/windows-11-system-requirements" target="_blank" rel="noopener noreferrer">Microsoft: Windows 11 System Requirements</a> — check the minimum hardware requirements.</li>
+<li><a href="https://support.microsoft.com/en-us/windows/experience/compatibility/how-to-use-the-pc-health-check-app" target="_blank" rel="noopener noreferrer">Microsoft: PC Health Check</a> — assess whether a Windows PC is eligible for Windows 11.</li>
+<li><a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025" target="_blank" rel="noopener noreferrer">Microsoft: Windows 10 End of Support</a> — understand the security implications of buying a laptop that still runs Windows 10.</li>
+<li><a href="https://www.intel.com/content/www/us/en/products/details/processors.html" target="_blank" rel="noopener noreferrer">Intel Processor Product Information</a> — verify exact Intel processor specifications.</li>
+<li><a href="https://www.amd.com/en/products/processors/laptop.html" target="_blank" rel="noopener noreferrer">AMD Laptop Processors</a> — compare AMD laptop processor families and specifications.</li>
+</ul>`,
 },
   {
   slug: "free-ai-tools-for-web-building",
