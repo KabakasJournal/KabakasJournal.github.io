@@ -848,6 +848,18 @@ Your first draft has a different responsibility</h2>
 
     <p>If you cannot answer these questions, take time to investigate before making the purchase.</p>
 
+    <h2>9. Check operating-system support before buying</h2>
+
+    <p>A laptop should not be judged only by whether it switches on or runs the operating system currently installed on it. Check whether the hardware can run a supported operating system and whether the manufacturer still provides drivers for the device. This matters particularly when buying an older or fairly used laptop.</p>
+
+    <p>For buyers considering Windows, Windows 10 support ended on 14 October 2025. Microsoft no longer provides its regular free security updates, feature updates or technical assistance for Windows 10. The computer will still work, but continuing to use an unsupported system without an applicable security-update arrangement increases risk. Before buying an older laptop, check whether its exact hardware meets Windows 11 requirements and whether the upgrade is supported. Do not rely only on a seller's claim that Windows 11 has been installed.</p>
+
+    <p>Microsoft's PC Health Check tool can help assess Windows 11 eligibility. Also check the laptop manufacturer's support page for the exact model, available drivers and firmware updates. A machine that is inexpensive but cannot run a supported operating system may become a poor long-term purchase.</p>
+
+    <h2>10. Verify the exact model, not just the product family</h2>
+
+    <p>Ask the seller for the full laptop model number and exact processor model. Use the processor manufacturer's product information to confirm the specifications rather than relying only on a shop label or handwritten description. Compare the actual configuration with the advertised RAM, storage and graphics. If the laptop is used, inspect it in person and test the components before paying.</p>
+
     <h2>Final Thoughts</h2>
 
     <p>Choosing a laptop should never be a decision based entirely on brand popularity, appearance or the highest specification a salesperson can mention. It should be a decision based on understanding.</p>
