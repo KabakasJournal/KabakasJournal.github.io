@@ -544,14 +544,11 @@ export const POSTS = [
   cover: { a: "#0E2A2B", b: "#1F6F6B", symbol: "✎" },
   excerpt:
     "Perfectionism has stopped more stories from being written than a lack of ideas ever will. Learn why your first draft does not need to be beautiful, how to overcome the urge to keep editing, and how to turn unfinished ideas into completed work.",
-  content: `
-    <p>For years, I had a habit that looked like dedication but was quietly destroying my writing progress. Whenever I wrote a sentence, I wanted it to be perfect. I would change a word, rearrange a paragraph, delete an entire section and start again. Sometimes, I spent more time correcting the opening paragraph than developing the story itself.</p>
+  content: `<p>Many writers know the feeling: a document is open, the first sentence is written, and almost immediately the urge to correct it appears. A word is replaced, a paragraph is rearranged and the opening is rewritten. The writer may spend a long time polishing a small section while the rest of the article, story or chapter remains untouched.</p>
 
-    <p>The strange part was that I felt productive. I was writing, after all. But weeks could pass, and I would still be standing at the beginning of the same piece. I had become so concerned with making every sentence beautiful that I had forgotten the most important responsibility of a writer: finishing the work.</p>
+<p>Wanting good writing is not the problem. The difficulty begins when every sentence is expected to sound finished before the writer has discovered what the whole piece needs to say. A first draft and a final draft have different jobs, and confusing those jobs can make finishing unnecessarily difficult.</p>
 
-    <p>That experience taught me something important. Sometimes, the biggest obstacle between a writer and a completed piece is not a lack of talent, inspiration or ideas. It is the inability to allow an imperfect beginning.</p>
-
-    <h2>Your first draft has a different responsibility</h2>
+Your first draft has a different responsibility</h2>
 
     <p>A first draft is not the final product. It is the raw material from which the final product will emerge. Its responsibility is to capture your thoughts, establish your direction and give your ideas somewhere to live outside your imagination.</p>
 
@@ -589,13 +586,18 @@ export const POSTS = [
 
     <ol>
       <li><strong>Write for 25 minutes without editing.</strong> Set a timer and concentrate on moving forward. Do not return to previous paragraphs simply because a sentence could sound better.</li>
-      <li><strong>Use placeholders instead of stopping.</strong> If you cannot remember a date, quotation or technical detail, write [check this later] and continue. Research can happen during revision.</li>
+      <li><strong>Use placeholders instead of stopping.</strong> If you cannot remember a date, quotation or technical detail, write [check this later] and continue. If you are unsure about a fact, mark it clearly with a note such as [verify this claim] and continue with the draft. Before publication, return to the note, check a reliable source and either correct the statement or remove it.</li>
       <li><strong>Follow the idea before judging the language.</strong> If a paragraph communicates what you mean, leave it alone for now. You can improve its expression when the draft is complete.</li>
       <li><strong>Accept imperfect sections.</strong> Some paragraphs will be stronger than others. Some ideas may not work. Keep moving until you have enough material to evaluate the entire piece.</li>
       <li><strong>Leave yourself a starting point for tomorrow.</strong> Before ending a writing session, make a brief note about what should happen next. This reduces the effort required to return to the work.</li>
     </ol>
 
-    <h2>What if you do not know what to write next?</h2>
+    <h2>A quick example: draft first, refine second</h2>
+<p>Imagine you are writing about why students should practise Mathematics. A rough first-draft sentence might be: "Students need to practise Mathematics because it helps them understand how to solve questions and they become better when they keep trying."</p>
+<p>During revision, you might make the point more direct: "Regular practice helps students recognise problem patterns, apply mathematical methods and identify mistakes before an examination."</p>
+<p>The first sentence gave you the idea. The second communicates it more precisely. You did not need to stop the drafting process to produce the improved version immediately.</p>
+
+<h2>What if you do not know what to write next?</h2>
 
     <p>Sometimes, the difficulty is not perfectionism. You simply do not know how to continue. When this happens, resist the temptation to abandon the entire piece.</p>
 
@@ -958,7 +960,17 @@ export const POSTS = [
     <p>Start with what you have. Build something small, ask better questions, learn from your mistakes and improve one step at a time.</p>
 
     <p><strong>The goal is not simply to use AI to build a website. The goal is to become someone who understands how to build, improve and maintain one.</strong></p>
-  `,
+  
+
+<h2>Use official documentation alongside AI</h2>
+<p>AI-generated explanations can be useful, but they should not be your only learning resource. When you are learning web development, compare important explanations with maintained documentation. The MDN learning pathway introduces the structure of websites, HTML, CSS, JavaScript and publishing. For Ollama, consult its official documentation for installation, supported models, hardware requirements and current features. Tool interfaces, model libraries, pricing and system requirements can change, so check the current documentation before following an old tutorial.</p>
+
+<h2>Further learning</h2>
+<ul>
+<li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website" target="_blank" rel="noopener noreferrer">MDN: Your First Website</a> — a beginner-friendly path through planning, HTML, CSS, JavaScript and publishing.</li>
+<li><a href="https://docs.ollama.com/" target="_blank" rel="noopener noreferrer">Ollama Documentation</a> — current installation, model and usage guidance.</li>
+<li><a href="https://code.visualstudio.com/docs" target="_blank" rel="noopener noreferrer">Visual Studio Code Documentation</a> — editor features, project workflows and extensions.</li>
+</ul>`,
 },
  {
   slug: "a-calm-daily-routine-for-creators",
