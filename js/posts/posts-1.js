@@ -657,7 +657,7 @@ Your first draft has a different responsibility</h2>
   title: "Understanding Computer Hardware: How to Choose the Right Laptop Without Wasting Your Money",
   category: "Technology",
   tags: ["computer-hardware", "laptops", "technology", "computer-buying-guide", "beginners"],
-  date: "2026-11-14",
+  date: "2026-12-06",
   updated: "2026-12-06",
   readTime: 10,
   cover: { a: "#14213D", b: "#2563A6", symbol: "◆" },
