@@ -9,7 +9,7 @@ window.CONFIG = {
 
   author: "Ezeikpe Akachukwu Kingsley (Kabaka)",
 
-  authorRole: "Nurse, Author, Teacher & Technology Entrepreneur",
+  authorRole: "Registered Nurse (RN), Author, Teacher & Technology Entrepreneur",
 
   authorBio: "I’m Kabaka, a registered nurse, writer, educator and app developer. I write about healthcare, education, research, technology and the experience of learning and creating.",
 
@@ -27,7 +27,7 @@ window.CONFIG = {
     "Kabaka's Journal is an independent publication, not a healthcare provider, examination authority or academic journal. Its educational articles do not replace professional advice, official instructions or the original sources linked in the text.",
 
     "Thank you for reading. I welcome thoughtful questions, feedback and corrections through the contact page."
-  ]
+  ],
 
   email: "ezeikpeakachukwu0@gmail.com",
 
