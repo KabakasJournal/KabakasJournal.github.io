@@ -787,3 +787,79 @@ main:focus{outline:none}
 @media (max-width:560px){.foot-grid{grid-template-columns:1fr}}
 
 .card .foot{display:block}
+
+
+/* --- Editorial polish: clearer homepage hierarchy and keyboard states --- */
+.home-intro{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  max-width:none;
+  margin:2.4rem 0 2rem;
+  padding:clamp(2rem,5vw,4rem);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:28px;
+  background:linear-gradient(125deg,#102b45 0%,#174c78 62%,#1766a6 100%);
+  box-shadow:0 22px 55px rgba(16,43,69,.18);
+}
+.home-intro::after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:clamp(220px,34vw,440px);
+  aspect-ratio:1;
+  right:-8%;
+  top:-48%;
+  border:1px solid rgba(232,184,92,.26);
+  border-radius:50%;
+  box-shadow:0 0 0 28px rgba(232,184,92,.045),0 0 0 58px rgba(255,255,255,.025);
+  pointer-events:none;
+}
+.home-intro .section-kicker{color:#f1c875}
+.home-intro h1{
+  position:relative;
+  z-index:1;
+  max-width:18ch;
+  color:#fff;
+  font-size:clamp(2.45rem,5.6vw,4.25rem);
+}
+.home-intro p{
+  position:relative;
+  z-index:1;
+  max-width:58ch;
+  color:rgba(255,255,255,.82);
+}
+.home-intro .home-actions{position:relative;z-index:1}
+.home-intro .btn{
+  background:#e8b85c;
+  color:#17243a;
+  border:1px solid #e8b85c;
+  box-shadow:0 7px 18px rgba(0,0,0,.12);
+}
+.home-intro .btn:hover{background:#f2ca7a;color:#17243a}
+.home-intro .btn.ghost{
+  background:rgba(255,255,255,.08);
+  color:#fff;
+  border-color:rgba(255,255,255,.45);
+  box-shadow:none;
+}
+.home-intro .btn.ghost:hover{background:rgba(255,255,255,.16)}
+.topic:focus-visible,.card:focus-visible,.filters a:focus-visible,
+.nav a:focus-visible,.more-link:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:4px;
+}
+.topic::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  border:1px solid rgba(255,255,255,.16);
+  pointer-events:none;
+}
+.topic strong,.topic small{position:relative;z-index:1}
+@media(max-width:600px){
+  .home-intro{margin:1.4rem 0 1.6rem;padding:1.65rem 1.35rem;border-radius:22px}
+  .home-intro h1{font-size:clamp(2.25rem,10vw,3rem)}
+  .home-intro .home-actions{gap:.65rem}
+}

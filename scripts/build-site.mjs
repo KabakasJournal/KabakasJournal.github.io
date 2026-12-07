@@ -51,7 +51,9 @@ const pre = depth => '../'.repeat(depth);
 const write = (rel, text) => {
   const file = path.join(root, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, text, 'utf8');
+  // Keep generated HTML and XML clean and deterministic.
+  const output = String(text).replace(/[ \\t]+$/gm, '').replace(/\\n{3,}/g, '\\n\\n');
+  fs.writeFileSync(file, output, 'utf8');
 };
 const fragment = name => {
   const raw = fs.readFileSync(path.join(root, 'content', name), 'utf8');
@@ -70,13 +72,19 @@ const CATEGORIES = [
 ].map(c => ({ ...c, slug: slugify(c.name), image: `images/${slugify(c.name)}.jpg` }));
 
 /* ---------- posts ---------- */
-const POSTS = ALL_POSTS
-  .filter(p => p && p.published === true)
-  .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+// js/posts/index.js is the single publication gate: it includes every record
+// except records explicitly marked published:false, validates unique slugs,
+// and sorts newest first. Do not apply a second, stricter filter here.
+const POSTS = ALL_POSTS;
 
+const buildSlugs = new Set();
 for (const p of POSTS) {
   if (!/^[a-z0-9-]+$/.test(String(p.slug || ''))) throw new Error(`Invalid article slug: ${p.slug}`);
+  if (buildSlugs.has(p.slug)) throw new Error(`Duplicate published article slug: ${p.slug}`);
+  buildSlugs.add(p.slug);
+  if (!clean(p.title)) throw new Error(`Missing article title: ${p.slug}`);
   if (!CATEGORIES.some(c => c.name === p.category)) throw new Error(`Unknown category "${p.category}" in ${p.slug}`);
+  if (!String(p.content || '').trim()) throw new Error(`Missing article content: ${p.slug}`);
 }
 const catOf = name => CATEGORIES.find(c => c.name === name);
 const postsIn = name => POSTS.filter(p => p.category === name);
@@ -256,7 +264,7 @@ const sitePerson = { '@type': 'Person', name: author, url: SITE, jobTitle: autho
   const latest = POSTS.slice(0, 6);
   const tiles = activeCategories.map(c => {
     const n = postsIn(c.name).length;
-    return `<a class="topic" href="category/${c.slug}/" style="--topic-image:url('../${imageOf(postsIn(c.name)[0])}')"><strong>${esc(c.name)}</strong><small>${n} article${n === 1 ? '' : 's'}</small></a>`;
+    return `<a class="topic" href="category/${c.slug}/" style="--topic-image:url('${imageOf(postsIn(c.name)[0])}')"><strong>${esc(c.name)}</strong><small>${n} article${n === 1 ? '' : 's'}</small></a>`;
   }).join('\n        ');
   const body = `  <section class="home-intro" aria-labelledby="home-intro-title">
     <span class="section-kicker">Welcome to the journal</span>
@@ -372,7 +380,7 @@ for (const p of POSTS) {
     <h1>${esc(title)}</h1>
     <div class="byline"><span>By ${esc(author)}</span>${isDate(p.date) ? `<time datetime="${p.date}">${fmtDate(p.date)}</time>` : ''}${isDate(p.updated) && p.updated !== p.date ? `<span>Updated ${fmtDate(p.updated)}</span>` : ''}<span>${Math.max(1, Number(p.readTime) || 1)} min read</span></div>
     <figure class="article-cover"><img src="../../${esc(img)}" alt="${esc(title)}"></figure>
-    <div class="prose">${p.content}</div>
+    <div class="prose">${String(p.content || '').trim()}</div>
     ${health}
     <div class="tags">${tags}</div>
     <section class="share-section" aria-label="Share this article">

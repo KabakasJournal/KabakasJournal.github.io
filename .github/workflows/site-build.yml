@@ -1,0 +1,67 @@
+name: Site build verification
+
+on:
+  push:
+    branches:
+      - site-consistency-repair
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build the complete static site
+        run: npm run build
+
+      - name: Verify published articles, generated pages and sitemap
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import { POSTS } from './js/posts/index.js';
+
+          const searchSource = fs.readFileSync('js/search-index.js', 'utf8');
+          const match = searchSource.match(/window\.SEARCH_INDEX = ([\s\S]*?);\s*window\.SEARCH_CATEGORIES/);
+          if (!match) throw new Error('Generated search index could not be read.');
+
+          const searchIndex = JSON.parse(match[1]);
+          const slugs = POSTS.map(post => post.slug);
+          const uniqueSlugs = new Set(slugs);
+
+          if (uniqueSlugs.size !== POSTS.length) {
+            throw new Error('Duplicate published article slugs detected.');
+          }
+          if (searchIndex.length !== POSTS.length) {
+            throw new Error(`Search index has ${searchIndex.length} records; expected ${POSTS.length}.`);
+          }
+
+          for (const slug of slugs) {
+            if (!fs.existsSync(`articles/${slug}/index.html`)) {
+              throw new Error(`Missing generated article page: ${slug}`);
+            }
+          }
+
+          const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
+          const sitemapUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
+          if (new Set(sitemapUrls).size !== sitemapUrls.length) {
+            throw new Error('Duplicate URLs detected in sitemap.xml.');
+          }
+
+          console.log(`Verified ${POSTS.length} published articles, matching search records, article pages and ${sitemapUrls.length} unique sitemap URLs.`);
+          NODE
+
+      - name: Check generated changes for whitespace errors
+        run: git diff --check
