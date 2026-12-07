@@ -53,7 +53,7 @@ const write = (rel, text) => {
   const file = path.join(root, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   // Keep generated HTML and XML clean and deterministic.
-  const output = String(text).replace(/[ \\t]+$/gm, '').replace(/\\n{3,}/g, '\\n\\n');
+  const output = String(text).replace(/[ \t]+$/gm, '').replace(/\n{3,}/g, '\n\n');
   fs.writeFileSync(file, output, 'utf8');
 };
 const fragment = name => {
