@@ -7,8 +7,8 @@
 */
 export const POSTS = [
   {
-    slug: "medication-safety-in-nursing",
-    published: true,
+    slug: "medication-safety-in-nursing-legacy",
+    published: false,
     image: "images/nursing/medication-safety-in-nursing.svg",
     title: "Medication Safety in Nursing: Understanding the Errors That Can Put Patients at Risk",
     category: "Nursing",
