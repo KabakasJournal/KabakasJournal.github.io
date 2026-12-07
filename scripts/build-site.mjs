@@ -378,7 +378,7 @@ for (const p of POSTS) {
     <h1>${esc(title)}</h1>
     <div class="byline"><span>By ${esc(author)}</span>${isDate(p.date) ? `<time datetime="${p.date}">${fmtDate(p.date)}</time>` : ''}${isDate(p.updated) && p.updated !== p.date ? `<span>Updated ${fmtDate(p.updated)}</span>` : ''}<span>${Math.max(1, Number(p.readTime) || 1)} min read</span></div>
     <figure class="article-cover"><img src="../../${esc(img)}" alt="${esc(title)}"></figure>
-    <div class="prose">${p.content}</div>
+    <div class="prose">${String(p.content || '').trim()}</div>
     ${health}
     <div class="tags">${tags}</div>
     <section class="share-section" aria-label="Share this article">
