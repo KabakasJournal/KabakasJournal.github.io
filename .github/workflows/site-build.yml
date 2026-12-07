@@ -1,6 +1,9 @@
 name: Site build verification
 
 on:
+  push:
+    branches:
+      - site-consistency-repair
   pull_request:
     branches:
       - main
