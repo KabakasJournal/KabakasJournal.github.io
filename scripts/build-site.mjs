@@ -51,7 +51,9 @@ const pre = depth => '../'.repeat(depth);
 const write = (rel, text) => {
   const file = path.join(root, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, text, 'utf8');
+  // Keep generated HTML and XML clean and deterministic.
+  const output = String(text).replace(/[ \\t]+$/gm, '').replace(/\\n{3,}/g, '\\n\\n');
+  fs.writeFileSync(file, output, 'utf8');
 };
 const fragment = name => {
   const raw = fs.readFileSync(path.join(root, 'content', name), 'utf8');
