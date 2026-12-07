@@ -1,5 +1,6 @@
 /*
   KABAKA'S JOURNAL - SITE BUILDER
+  Production pages are regenerated from the canonical article collection.
 
   Run with:   npm run build
 
