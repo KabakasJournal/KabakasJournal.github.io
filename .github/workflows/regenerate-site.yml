@@ -1,0 +1,72 @@
+name: Regenerate published journal pages
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'js/posts/**'
+      - 'js/config.js'
+      - 'scripts/build-site.mjs'
+      - 'scripts/icons.mjs'
+      - 'content/**'
+      - 'package.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: journal-static-build
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Regenerate all static pages
+        run: npm run build
+
+      - name: Verify generated article and search records
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import { POSTS } from './js/posts/index.js';
+          const source = fs.readFileSync('js/search-index.js', 'utf8');
+          const match = source.match(/window\\.SEARCH_INDEX = ([\\s\\S]*?);\\s*window\\.SEARCH_CATEGORIES/);
+          if (!match) throw new Error('Search index was not generated.');
+          const search = JSON.parse(match[1]);
+          if (search.length !== POSTS.length) throw new Error('Search index/article count mismatch.');
+          const slugs = POSTS.map(p => p.slug);
+          if (new Set(slugs).size !== slugs.length) throw new Error('Duplicate article slugs.');
+          for (const slug of slugs) {
+            if (!fs.existsSync(`articles/${slug}/index.html`)) throw new Error(`Missing article page: ${slug}`);
+          }
+          const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
+          const urls = [...sitemap.matchAll(/<loc>(.*?)<\\/loc>/g)].map(m => m[1]);
+          if (new Set(urls).size !== urls.length) throw new Error('Duplicate sitemap URLs.');
+          console.log(`Validated ${POSTS.length} articles and ${urls.length} sitemap URLs.`);
+          NODE
+
+      - name: Commit generated production pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Generated pages are already current."
+          else
+            git commit -m "Regenerate journal pages from the article collection"
+            git push origin HEAD:main
+          fi
