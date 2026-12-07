@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - site-consistency-repair
+      - technical-corrections-only
   pull_request:
     branches:
       - main
