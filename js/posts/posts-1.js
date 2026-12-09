@@ -653,7 +653,7 @@ Your first draft has a different responsibility</h2>
   {
   slug: "understanding-computer-hardware-choose-right-laptop",
   published: true,
-  image: "images/technology/free-ai-tools-for-web-building.jpg",
+  image: "images/technology.jpg",
   title: "Understanding Computer Hardware: How to Choose the Right Laptop Without Wasting Your Money",
   category: "Technology",
   tags: ["computer-hardware", "laptops", "technology", "computer-buying-guide", "beginners"],
@@ -802,7 +802,7 @@ Your first draft has a different responsibility</h2>
   {
     "slug": "free-ai-tools-for-web-building",
     "published": true,
-    "image": "images/technology/free-ai-tools-for-web-building.jpg",
+    "image": "images/technology.jpg",
     "title": "Building Websites with Free AI Tools: A Beginner's Guide",
     "category": "Technology",
     "tags": [
