@@ -802,7 +802,7 @@ Your first draft has a different responsibility</h2>
   {
     "slug": "free-ai-tools-for-web-building",
     "published": true,
-    "image": "images/technology.jpg",
+    "image": "images/technology/free-ai-tools-for-web-building.jpg",
     "title": "Building Websites with Free AI Tools: A Beginner's Guide",
     "category": "Technology",
     "tags": [
